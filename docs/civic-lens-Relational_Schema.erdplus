@@ -1,0 +1,1099 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+        "type": "Table",
+        "position": {
+          "x": 406.99186741818426,
+          "y": -16.02445586953688
+        },
+        "data": {
+          "label": "CITIZEN",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "8e565002-d916-4c1b-b892-ed8bc80c6e75",
+              "name": "Citizen_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "713f89d6-214d-4200-abc0-560e120e89c1",
+              "name": "Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "42575f47-b69f-4606-84b9-265dd08fd76a",
+              "name": "Email",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isUnique": true
+            },
+            {
+              "id": "9ad0742e-33c9-448d-85a5-032ab786544b",
+              "name": "Phone",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d0ae0498-4a27-46ec-9b70-855e9bf05f66",
+              "name": "Area",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "22ab6e87-fe1d-44e7-ad82-3caf3442aa81",
+              "name": "DateJoined",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 174
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "3e283d3d-802b-4e36-b7a1-8205764ea2c3",
+        "type": "Table",
+        "position": {
+          "x": 1002.247975136122,
+          "y": 332.7386664173975
+        },
+        "data": {
+          "label": "CATEGORY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "81f91c2e-40a2-4b1a-82f7-067f6e948993",
+              "name": "Category_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "fcdc807a-e801-43fc-82ec-9fc68fe9d2dd",
+              "name": "CategoryName",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isUnique": true
+            },
+            {
+              "id": "9dc14b44-c568-4da7-b7ba-3ce533d7b846",
+              "name": "Department",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 100
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "07cd1bd2-ac18-4d31-919c-7bafc706696c",
+        "type": "Table",
+        "position": {
+          "x": 711,
+          "y": -21
+        },
+        "data": {
+          "label": "LOCATION",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "ffedbc39-f4b3-4669-913f-811c8512bf26",
+              "name": "Location_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "3716ad97-cf75-414a-81fa-9f2ce1facf98",
+              "name": "Latitude",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "903325ce-50f9-461c-a26a-17d068d533d4",
+              "name": "Longitude",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a4f1068b-aff2-41c8-bf84-b7aedad6d9c2",
+              "name": "Zone",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6977ea06-acc9-43e1-b93e-548a7e4e28a0",
+              "name": "Landmark",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "7bb6d6be-6751-40ae-82ed-a1c0066fa7b3",
+              "name": "City",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 174
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "type": "Table",
+        "position": {
+          "x": 712.8248537249207,
+          "y": 183.69749214298457
+        },
+        "data": {
+          "label": "ISSUEREPORT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "706a47a4-23ce-4080-b9df-8f5957425d57",
+              "name": "Report_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "cf55f828-479a-4ed5-bfcf-d96e2c352a27",
+              "name": "Title",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "61a8c91e-21af-42fb-a531-ff89212d7a88",
+              "name": "Description",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "72e6e533-f037-4250-af75-92fddaf610ee",
+              "name": "DateReported",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "22b00ea4-45ce-436e-8096-942db8609dea",
+              "name": "Status",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "db38be94-49af-4a6a-9867-b1ec90aef632",
+              "name": "fk_CITIZEN",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "70ca7a2a-daf4-4dd1-8178-dfaf82c79021",
+                "sourceTableId": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+                "columns": [
+                  {
+                    "id": "fk_8e565002-d916-4c1b-b892-ed8bc80c6e75",
+                    "name": "Citizen_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "940b2473-65e6-47e3-beeb-b301f1e3d52b",
+              "name": "fk_CATEGORY",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "640a983d-f746-4a9b-909b-75dcfcdd311b",
+                "sourceTableId": "3e283d3d-802b-4e36-b7a1-8205764ea2c3",
+                "columns": [
+                  {
+                    "id": "fk_81f91c2e-40a2-4b1a-82f7-067f6e948993",
+                    "name": "Category_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "5e86f586-0134-421b-8c2b-b7732937f6b9",
+              "name": "fk_LOCATION",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "3910d8ac-9d34-4296-a6d9-09ad89d91614",
+                "sourceTableId": "07cd1bd2-ac18-4d31-919c-7bafc706696c",
+                "columns": [
+                  {
+                    "id": "fk_ffedbc39-f4b3-4669-913f-811c8512bf26",
+                    "name": "Location_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 225
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "cf03fc56-dc4e-4b44-aca2-7c2554f7ec41",
+        "type": "Table",
+        "position": {
+          "x": 1012.7106323149625,
+          "y": 471.40149646463976
+        },
+        "data": {
+          "label": "INFRASTRUCTURE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "8b2e942e-f563-4b2e-9317-1d063258cee1",
+              "name": "RoadType",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "8026ee51-5d0b-458d-b235-d7d05e436b2f",
+              "name": "DamageLevel",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a251a22c-d92d-4885-89ba-ff7be0f7231d",
+              "name": "fk_ISSUEREPORT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "1b74b90c-f636-4dd1-99bb-4dc042cdd7ce",
+                "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+                "columns": [
+                  {
+                    "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                    "name": "Report_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "d2425d3a-b02c-47d1-b7c1-4d6e5a130846",
+        "type": "Table",
+        "position": {
+          "x": 1013.7537044536734,
+          "y": 183.56032397822045
+        },
+        "data": {
+          "label": "SAFETY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "beab0fb6-cf50-4ab0-a7d5-fee2ffc067b1",
+              "name": "ThreatLevel",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "723021ba-21eb-451c-8f61-6c220bd4e24f",
+              "name": "IsArmed",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2021eabd-0a5a-4cf1-8702-e04181dc1d9c",
+              "name": "fk_ISSUEREPORT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "6c4a652b-2ddd-47f5-9edb-620db84ae3f1",
+                "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+                "columns": [
+                  {
+                    "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                    "name": "Report_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "5b24659a-eeb2-4c65-b8c4-1422a65eddae",
+        "type": "Table",
+        "position": {
+          "x": 1011.9004604211532,
+          "y": 592.9425215378176
+        },
+        "data": {
+          "label": "ENVIRONMENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "b76b99f8-b79c-4e4b-b016-5eb9c196b5af",
+              "name": "PollutionType",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "0134d4db-4d03-41d9-b3f7-daca75e9d1c7",
+              "name": "AffectedArea",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fa84c898-9184-4237-9ab4-a54ea7d65f0e",
+              "name": "fk_ISSUEREPORT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "4cbc953d-0727-4572-9476-7ec87babf6aa",
+                "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+                "columns": [
+                  {
+                    "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                    "name": "Report_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "143a02ee-b4be-44d2-b0b4-143630c879ad",
+        "type": "Table",
+        "position": {
+          "x": 1014.7587040871181,
+          "y": -37.662354497212206
+        },
+        "data": {
+          "label": "STATUSUPDATE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "d7754c39-2cb1-49ba-afb6-04868f5e8b22",
+              "name": "Update_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "249d5b73-4d5f-45a2-872f-91f8ced926f4",
+              "name": "UpdatedbBy",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e7a15286-31e1-4566-a3c9-47661e5c7ca5",
+              "name": "Status",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "b3bc96a1-5d5e-4fa1-98a8-fc1f082930c5",
+              "name": "Remarks",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "4431953a-2c7a-4cf7-973f-9a0cf518b6b6",
+              "name": "UpdatedAt",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "399f6e56-619c-473f-80f9-d5ac59abd860",
+              "name": "fk_ISSUEREPORT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "6df69135-2d35-42e9-8f74-a2e5781ae8aa",
+                "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+                "columns": [
+                  {
+                    "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                    "name": "Report_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 175
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "fd5698ec-66f9-4917-86e7-ad49575b649f",
+        "type": "Table",
+        "position": {
+          "x": 407.82688395030755,
+          "y": 449.3482707359513
+        },
+        "data": {
+          "label": "ENTITY",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "a16bd0f3-f716-4e1d-88ee-e1971c9ead42",
+              "name": "Entity_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "f198f4b8-25b8-46ff-8113-a39e2a034760",
+              "name": "Name",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ada9a384-f8bf-4e26-88a2-073d338af168",
+              "name": "Type",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c3d8842b-4886-46fb-8a6b-36ea781993fd",
+              "name": "ContactInfo",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "12b6fd8c-8ebb-4623-9e56-992b3d358f70",
+              "name": "Zone",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 150
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "67fcd2c0-f322-49c8-85dd-4ced47b9ec96",
+        "type": "Table",
+        "position": {
+          "x": 407.4711274117369,
+          "y": 173.90311112350162
+        },
+        "data": {
+          "label": "VOLUNTEER",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "9ae8370f-7871-4330-b900-f5d9317a1be1",
+              "name": "Skills",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "8cee6909-c659-419f-83ec-7a3317ef4d04",
+              "name": "Availability",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "4e88f8cf-cdd7-42f6-aa48-c7df4cdf082d",
+              "name": "fk_CITIZEN",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "a9b163b7-1059-4871-bff8-81169fdc8019",
+                "sourceTableId": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+                "columns": [
+                  {
+                    "id": "fk_8e565002-d916-4c1b-b892-ed8bc80c6e75",
+                    "name": "Citizen_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 101
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "6cb0a6f8-778e-4e78-a7b1-714f210400f9",
+        "type": "Table",
+        "position": {
+          "x": 101.98258055182137,
+          "y": 228.72646965002528
+        },
+        "data": {
+          "label": "RESOLUTION",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "cb0ecb0d-06ce-4a49-a24d-8b4a2eb7e01a",
+              "name": "Resolution_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "41052efa-d165-4dd8-a3b8-288ad923dd8b",
+              "name": "ResolvedDate",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "dbf99ae2-f11d-4652-a521-03bd032bb7dc",
+              "name": "VerifiedBy",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "5eefef4f-cc47-46a1-8712-806d2eec9bbf",
+              "name": "ResolutionNote",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "473c9412-04cd-4a3f-bedc-a4ff50859321",
+              "name": "fk_ASSIGNMENT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "00662ec4-9761-4796-9f1f-40a454f3aec8",
+                "sourceTableId": "0a89c379-3a37-401d-a691-700217531a53",
+                "columns": [
+                  {
+                    "id": "fk_5f2e3447-15b4-4211-bb76-84c94309b4d1",
+                    "name": "Assignment_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 150
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "0a89c379-3a37-401d-a691-700217531a53",
+        "type": "Table",
+        "position": {
+          "x": 407.7368473551481,
+          "y": 303.03741749765504
+        },
+        "data": {
+          "label": "ASSIGNMENT",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "5f2e3447-15b4-4211-bb76-84c94309b4d1",
+              "name": "Assignment_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "position": 0
+            },
+            {
+              "id": "b885d781-8318-4a2c-819d-2610fa66f301",
+              "name": "fk_ISSUEREPORT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "10c51c11-dfee-4abf-9395-0472f56defe4",
+                "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+                "columns": [
+                  {
+                    "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                    "name": "Report_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "position": 1
+            },
+            {
+              "id": "9560521c-e95d-484d-b850-7e7baa05ff8f",
+              "name": "fk_ENTITY",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "e5f38abb-b008-4254-8007-5b8fe74ae747",
+                "sourceTableId": "fd5698ec-66f9-4917-86e7-ad49575b649f",
+                "columns": [
+                  {
+                    "id": "fk_a16bd0f3-f716-4e1d-88ee-e1971c9ead42",
+                    "name": "Entity_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "position": 2
+            },
+            {
+              "id": "1e6c1e2d-5187-4ce3-8ba1-4a9f56a8f677",
+              "name": "DateAssigned",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "position": 3
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 126
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "955390b1-f011-4604-a916-5dbccb583427",
+        "type": "Table",
+        "position": {
+          "x": 103.02173049159015,
+          "y": 13.77115383811089
+        },
+        "data": {
+          "label": "VOLUNTEERPARTICIPATION",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "241b3aa0-5f9e-4e4c-b6a1-6881767c1e1c",
+              "name": "HoursContributed",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3bda0018-75c4-4c40-afc2-034ee7da61b9",
+              "name": "Participation_ID",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "593e0cc2-00bf-4e2d-bec1-a608c338d418",
+              "name": "fk_ASSIGNMENT",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "99b2fc6a-ed57-4b3b-bf30-d7eff568c005",
+                "sourceTableId": "0a89c379-3a37-401d-a691-700217531a53",
+                "columns": [
+                  {
+                    "id": "fk_5f2e3447-15b4-4211-bb76-84c94309b4d1",
+                    "name": "Assignment_ID",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 125
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "d964d7a3-c72e-465d-94eb-879ba0b2907d->80b934ed-a444-4ff6-8288-95b464a20610_70ca7a2a-daf4-4dd1-8178-dfaf82c79021",
+        "type": "Relational",
+        "source": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+        "targetHandle": "foreign-key-handle-70ca7a2a-daf4-4dd1-8178-dfaf82c79021",
+        "target": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "70ca7a2a-daf4-4dd1-8178-dfaf82c79021",
+            "sourceTableId": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+            "columns": [
+              {
+                "id": "fk_8e565002-d916-4c1b-b892-ed8bc80c6e75",
+                "name": "Citizen_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3e283d3d-802b-4e36-b7a1-8205764ea2c3->80b934ed-a444-4ff6-8288-95b464a20610_640a983d-f746-4a9b-909b-75dcfcdd311b",
+        "type": "Relational",
+        "source": "3e283d3d-802b-4e36-b7a1-8205764ea2c3",
+        "targetHandle": "foreign-key-handle-640a983d-f746-4a9b-909b-75dcfcdd311b",
+        "target": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "640a983d-f746-4a9b-909b-75dcfcdd311b",
+            "sourceTableId": "3e283d3d-802b-4e36-b7a1-8205764ea2c3",
+            "columns": [
+              {
+                "id": "fk_81f91c2e-40a2-4b1a-82f7-067f6e948993",
+                "name": "Category_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "07cd1bd2-ac18-4d31-919c-7bafc706696c->80b934ed-a444-4ff6-8288-95b464a20610_3910d8ac-9d34-4296-a6d9-09ad89d91614",
+        "type": "Relational",
+        "source": "07cd1bd2-ac18-4d31-919c-7bafc706696c",
+        "targetHandle": "foreign-key-handle-3910d8ac-9d34-4296-a6d9-09ad89d91614",
+        "target": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "3910d8ac-9d34-4296-a6d9-09ad89d91614",
+            "sourceTableId": "07cd1bd2-ac18-4d31-919c-7bafc706696c",
+            "columns": [
+              {
+                "id": "fk_ffedbc39-f4b3-4669-913f-811c8512bf26",
+                "name": "Location_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610->cf03fc56-dc4e-4b44-aca2-7c2554f7ec41_1b74b90c-f636-4dd1-99bb-4dc042cdd7ce",
+        "type": "Relational",
+        "source": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "targetHandle": "foreign-key-handle-1b74b90c-f636-4dd1-99bb-4dc042cdd7ce",
+        "target": "cf03fc56-dc4e-4b44-aca2-7c2554f7ec41",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "1b74b90c-f636-4dd1-99bb-4dc042cdd7ce",
+            "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+            "columns": [
+              {
+                "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                "name": "Report_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610->d2425d3a-b02c-47d1-b7c1-4d6e5a130846_6c4a652b-2ddd-47f5-9edb-620db84ae3f1",
+        "type": "Relational",
+        "source": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "targetHandle": "foreign-key-handle-6c4a652b-2ddd-47f5-9edb-620db84ae3f1",
+        "target": "d2425d3a-b02c-47d1-b7c1-4d6e5a130846",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "6c4a652b-2ddd-47f5-9edb-620db84ae3f1",
+            "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+            "columns": [
+              {
+                "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                "name": "Report_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610->5b24659a-eeb2-4c65-b8c4-1422a65eddae_4cbc953d-0727-4572-9476-7ec87babf6aa",
+        "type": "Relational",
+        "source": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "targetHandle": "foreign-key-handle-4cbc953d-0727-4572-9476-7ec87babf6aa",
+        "target": "5b24659a-eeb2-4c65-b8c4-1422a65eddae",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "4cbc953d-0727-4572-9476-7ec87babf6aa",
+            "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+            "columns": [
+              {
+                "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                "name": "Report_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610->143a02ee-b4be-44d2-b0b4-143630c879ad_6df69135-2d35-42e9-8f74-a2e5781ae8aa",
+        "type": "Relational",
+        "source": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "targetHandle": "foreign-key-handle-6df69135-2d35-42e9-8f74-a2e5781ae8aa",
+        "target": "143a02ee-b4be-44d2-b0b4-143630c879ad",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "6df69135-2d35-42e9-8f74-a2e5781ae8aa",
+            "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+            "columns": [
+              {
+                "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                "name": "Report_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "d964d7a3-c72e-465d-94eb-879ba0b2907d->67fcd2c0-f322-49c8-85dd-4ced47b9ec96_a9b163b7-1059-4871-bff8-81169fdc8019",
+        "type": "Relational",
+        "source": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+        "targetHandle": "foreign-key-handle-a9b163b7-1059-4871-bff8-81169fdc8019",
+        "target": "67fcd2c0-f322-49c8-85dd-4ced47b9ec96",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "a9b163b7-1059-4871-bff8-81169fdc8019",
+            "sourceTableId": "d964d7a3-c72e-465d-94eb-879ba0b2907d",
+            "columns": [
+              {
+                "id": "fk_8e565002-d916-4c1b-b892-ed8bc80c6e75",
+                "name": "Citizen_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "0a89c379-3a37-401d-a691-700217531a53->6cb0a6f8-778e-4e78-a7b1-714f210400f9_00662ec4-9761-4796-9f1f-40a454f3aec8",
+        "type": "Relational",
+        "source": "0a89c379-3a37-401d-a691-700217531a53",
+        "targetHandle": "foreign-key-handle-00662ec4-9761-4796-9f1f-40a454f3aec8",
+        "target": "6cb0a6f8-778e-4e78-a7b1-714f210400f9",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "00662ec4-9761-4796-9f1f-40a454f3aec8",
+            "sourceTableId": "0a89c379-3a37-401d-a691-700217531a53",
+            "columns": [
+              {
+                "id": "fk_5f2e3447-15b4-4211-bb76-84c94309b4d1",
+                "name": "Assignment_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "80b934ed-a444-4ff6-8288-95b464a20610->0a89c379-3a37-401d-a691-700217531a53_10c51c11-dfee-4abf-9395-0472f56defe4",
+        "type": "Relational",
+        "source": "80b934ed-a444-4ff6-8288-95b464a20610",
+        "targetHandle": "foreign-key-handle-10c51c11-dfee-4abf-9395-0472f56defe4",
+        "target": "0a89c379-3a37-401d-a691-700217531a53",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "10c51c11-dfee-4abf-9395-0472f56defe4",
+            "sourceTableId": "80b934ed-a444-4ff6-8288-95b464a20610",
+            "columns": [
+              {
+                "id": "fk_706a47a4-23ce-4080-b9df-8f5957425d57",
+                "name": "Report_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "fd5698ec-66f9-4917-86e7-ad49575b649f->0a89c379-3a37-401d-a691-700217531a53_e5f38abb-b008-4254-8007-5b8fe74ae747",
+        "type": "Relational",
+        "source": "fd5698ec-66f9-4917-86e7-ad49575b649f",
+        "targetHandle": "foreign-key-handle-e5f38abb-b008-4254-8007-5b8fe74ae747",
+        "target": "0a89c379-3a37-401d-a691-700217531a53",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "e5f38abb-b008-4254-8007-5b8fe74ae747",
+            "sourceTableId": "fd5698ec-66f9-4917-86e7-ad49575b649f",
+            "columns": [
+              {
+                "id": "fk_a16bd0f3-f716-4e1d-88ee-e1971c9ead42",
+                "name": "Entity_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "0a89c379-3a37-401d-a691-700217531a53->955390b1-f011-4604-a916-5dbccb583427_99b2fc6a-ed57-4b3b-bf30-d7eff568c005",
+        "type": "Relational",
+        "source": "0a89c379-3a37-401d-a691-700217531a53",
+        "targetHandle": "foreign-key-handle-99b2fc6a-ed57-4b3b-bf30-d7eff568c005",
+        "target": "955390b1-f011-4604-a916-5dbccb583427",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "99b2fc6a-ed57-4b3b-bf30-d7eff568c005",
+            "sourceTableId": "0a89c379-3a37-401d-a691-700217531a53",
+            "columns": [
+              {
+                "id": "fk_5f2e3447-15b4-4211-bb76-84c94309b4d1",
+                "name": "Assignment_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 291.2348548815106,
+      "y": 100.11961018026787,
+      "zoom": 0.6792232982592695
+    }
+  },
+  "name": "civic-lens-Relational_Schema",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 323553
+  },
+  "id": 763116,
+  "updatedAtTimestamp": 1796397655
+}
