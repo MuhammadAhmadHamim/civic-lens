@@ -33,20 +33,21 @@ prompt APPLICATION 217639 - civic-lens
 -- Application Export:
 --   Application:     217639
 --   Name:            civic-lens
---   Date and Time:   20:06 Saturday December 26, 2026
+--   Date and Time:   18:42 Monday December 28, 2026
 --   Exported By:     IAMAHMADHASHMI@GMAIL.COM
 --   Flashback:       0
 --   Export Type:     Application Export
 --     Pages:                     39
---       Items:                   71
---       Validations:              1
---       Processes:               43
+--       Items:                   72
+--       Validations:              2
+--       Processes:               46
 --       Regions:                104
 --       Buttons:                 76
 --       Dynamic Actions:         13
 --     Shared Components:
 --       Logic:
 --         Items:                  1
+--         Processes:              1
 --         Build Options:          1
 --       Navigation:
 --         Lists:                  2
@@ -108,12 +109,12 @@ wwv_imp_workspace.create_flow(
 ,p_substitution_string_01=>'APP_NAME'
 ,p_substitution_value_01=>'civic-lens'
 ,p_created_on=>wwv_flow_imp.dz('20261211183212Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226195617Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227182641Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_file_prefix=>nvl(wwv_flow_application_install.get_static_app_file_prefix,'')
 ,p_files_version=>2461401194752
-,p_version_scn=>'15875008892738'
+,p_version_scn=>'15875190731185'
 ,p_print_server_type=>'INSTANCE'
 ,p_file_storage=>'DB'
 ,p_is_pwa=>'Y'
@@ -28788,10 +28789,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE = ''ADMIN'';')).to_clob
-,p_version_scn=>'SH256:gao_39PklX3flexKtfyA9T20zf3hWnAzf-8_XIL4sZY'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:yPhvOa4NHfCBioI-TQyO4v96xyvCWUTCnAwkPnIHpew'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219192024Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219192024Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145553Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28806,10 +28807,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE IN (''ADMIN'',''CITIZEN'');')).to_clob
-,p_version_scn=>'SH256:f2QghHqM3BRzJkW2LS6TwWBvGObqRM6jvRWWfdUsdGI'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:oeINLEU4zHqb5pkNmM6CNlihENC86wMlKKjNozh9o1I'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261225175546Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225175859Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145603Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28824,10 +28825,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE IS NOT NULL;')).to_clob
-,p_version_scn=>'SH256:aOn2LgivXgfUslBfLwYWrP5hyvxWGXuqVrZ0eLUWpzU'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:lx3xh__hbUPCtqs_VtnucVT6dmKZpa6O291aSGEhPG4'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219191950Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219191950Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145611Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28842,10 +28843,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE = ''AUTHORITY'';')).to_clob
-,p_version_scn=>'SH256:mUpD53I8-2qYFBXzS2waDJfG5nQojnvvX6crsCX4qpU'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:u4pVoEGblWri_xyfO3I-FFzVroJlg9BRccTip9ybRB4'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219200345Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219200345Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145621Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28860,10 +28861,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE = ''CITIZEN'';')).to_clob
-,p_version_scn=>'SH256:0GKxEyJQpLdJxT_omMPQ25P3NP912xuRPISL59cIRi4'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:0WwYrfL_LgJjMYMyVREt5zJxYY2cHdmxDzLqPXObb10'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219200421Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219200421Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145630Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28878,10 +28879,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE IN (''CITIZEN'',''VOLUNTEER'');')).to_clob
-,p_version_scn=>'SH256:uTTlJU3TgxppOklKVp5z6JRYfRgt6m3GumjRVmWKckY'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:oNkbm6-lZJ_O4OY88v03uE2vOJNaRp_hvmwaTs8n1zI'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219192256Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219192256Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145640Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28896,10 +28897,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'');')).to_clob
-,p_version_scn=>'SH256:qPuSZaV1QkxdEVOIyAKKHS1B6FxoFFcqcdoW4rJRpU4'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:jJPl6r-hb6ROSxWegu4h-gCN1e6okQlSEZFZ5yHsYmo'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219192115Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219192115Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145650Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28914,10 +28915,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'',''VOLUNTEER'');')).to_clob
-,p_version_scn=>'SH256:aetHeKejkUUS_3cqgdN32WiTMoyMAYRmNBLs3vefUpY'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:UcoRWtWP0_FkkNYDkxbmdY1f9j2sHAnxZ1t-yA-BeDs'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219192222Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219192223Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145659Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28932,10 +28933,10 @@ wwv_flow_imp_shared.create_security_scheme(
 ,p_scheme_type=>'NATIVE_FUNCTION_BODY'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'plsql_function_body', 'RETURN :APP_USER_ROLE = ''VOLUNTEER'';')).to_clob
-,p_version_scn=>'SH256:EOj-31HTbWdCk8OUEqqqy2hgPAkPMUn15At1gC929IE'
-,p_caching=>'BY_USER_BY_SESSION'
+,p_version_scn=>'SH256:nycKWfrWsNHlgmBborTSXPU9coadIBk6EgmZBdqS9Rg'
+,p_caching=>'BY_USER_BY_PAGE_VIEW'
 ,p_created_on=>wwv_flow_imp.dz('20261219192154Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219192154Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145708Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -28946,15 +28947,43 @@ begin
 null;
 end;
 /
+prompt --application/shared_components/logic/application_processes/refresh_user_role
+begin
+wwv_flow_imp_shared.create_flow_process(
+ p_id=>wwv_flow_imp.id(27474827619821586712)
+,p_process_sequence=>1
+,p_process_point=>'BEFORE_HEADER'
+,p_process_name=>'Refresh User Role'
+,p_static_id=>'refresh-user-role'
+,p_process_sql_clob=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'BEGIN',
+'    SELECT Role',
+'      INTO :APP_USER_ROLE',
+'      FROM APPUSER',
+'     WHERE UPPER(Username) = UPPER(:APP_USER);',
+'EXCEPTION',
+'    WHEN NO_DATA_FOUND THEN',
+'        :APP_USER_ROLE := NULL;',
+'END;',
+''))
+,p_process_clob_language=>'PLSQL'
+,p_process_when_type=>'USER_IS_NOT_PUBLIC_USER'
+,p_version_scn=>'SH256:c2ovmbbHNequz8X7bHj7Yc0y6fuWupGEcW_m8yDoKwE'
+,p_created_on=>wwv_flow_imp.dz('20261227174740Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227174740Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
+end;
+/
 prompt --application/shared_components/logic/application_items/app_user_role
 begin
 wwv_flow_imp_shared.create_flow_item(
  p_id=>wwv_flow_imp.id(25676881385784456990)
 ,p_name=>'APP_USER_ROLE'
-,p_protection_level=>'I'
-,p_version_scn=>'SH256:7_z2ihNsxhc2OL7CJhSr5cTHY-nCAYQG1_MksuCgfTY'
+,p_version_scn=>'SH256:kSYTypOwPZZrHDpv60qkwc_V153sMisZg7Ia0HFxxDw'
 ,p_created_on=>wwv_flow_imp.dz('20261219165232Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219165232Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227174202Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -31624,7 +31653,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261218205128Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226170011Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164205Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -31659,6 +31688,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'CITIZEN'
+,p_query_where=>'(:APP_USER_ROLE = ''ADMIN'' OR Citizen_ID = CIVICLENS_MY_CITIZEN_ID)'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -31691,7 +31721,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261218205131Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226133719Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164205Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -31709,9 +31739,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:3:&APP_SESSION.::&DEBUG.:RP:P3_CITIZEN_ID:\#CITIZEN_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25494194574548556427
 ,p_created_on=>wwv_flow_imp.dz('20261218205131Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226133719Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164205Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -31848,9 +31879,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261218205131Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219195514Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164205Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -31889,7 +31919,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261218205125Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226133837Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227162046Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32108,7 +32138,8 @@ wwv_flow_imp_page.create_page_item(
 ,p_display_as=>'NATIVE_TEXT_FIELD'
 ,p_cSize=>32
 ,p_cMaxlength=>150
-,p_label_alignment=>'RIGHT'
+,p_read_only_when=>'P3_CITIZEN_ID'
+,p_read_only_when_type=>'ITEM_IS_NOT_NULL'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
@@ -32118,7 +32149,7 @@ wwv_flow_imp_page.create_page_item(
   'subtype', 'TEXT',
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261218205127Z')
-,p_updated_on=>wwv_flow_imp.dz('20261218205127Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227160653Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32175,6 +32206,29 @@ wwv_flow_imp_page.create_page_item(
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
+wwv_flow_imp_page.create_page_item(
+ p_id=>wwv_flow_imp.id(27317927030442566402)
+,p_name=>'PXX_PASSWORD'
+,p_is_required=>true
+,p_item_sequence=>70
+,p_item_plug_id=>wwv_flow_imp.id(25494185624630556083)
+,p_prompt=>'Initial Password'
+,p_source_type=>'ALWAYS_NULL'
+,p_display_as=>'NATIVE_PASSWORD'
+,p_cSize=>30
+,p_cMaxlength=>8
+,p_display_when=>'P3_CITIZEN_ID'
+,p_display_when_type=>'ITEM_IS_NULL'
+,p_field_template=>1612549609962752680
+,p_item_template_options=>'#DEFAULT#'
+,p_is_persistent=>'N'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'submit_when_enter_pressed', 'Y')).to_clob
+,p_created_on=>wwv_flow_imp.dz('20261227145424Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227145424Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
 wwv_flow_imp_page.create_page_process(
  p_id=>wwv_flow_imp.id(25494193421723556123)
 ,p_process_sequence=>50
@@ -32206,6 +32260,23 @@ wwv_flow_imp_page.create_page_process(
 ,p_internal_uid=>25494192658155556122
 ,p_created_on=>wwv_flow_imp.dz('20261218205128Z')
 ,p_updated_on=>wwv_flow_imp.dz('20261218205128Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_process(
+ p_id=>wwv_flow_imp.id(27317927110107566403)
+,p_process_sequence=>10
+,p_process_point=>'ON_SUBMIT_BEFORE_COMPUTATION'
+,p_process_type=>'NATIVE_PLSQL'
+,p_process_name=>'Profile creation'
+,p_static_id=>'new'
+,p_process_sql_clob=>'CIVICLENS_CREATE_LOGIN(:P3_EMAIL, :Pxx_PASSWORD, ''CITIZEN'');'
+,p_process_clob_language=>'PLSQL'
+,p_error_display_location=>'INLINE_IN_NOTIFICATION'
+,p_process_when_button_id=>wwv_flow_imp.id(25494192200860556122)
+,p_internal_uid=>27317927110107566403
+,p_created_on=>wwv_flow_imp.dz('20261227145424Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227162046Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32519,7 +32590,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261218205510Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226171456Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164253Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32586,7 +32657,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261218205513Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226140424Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164253Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32604,9 +32675,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:6:&APP_SESSION.::&DEBUG.:RP:P6_CATEGORY_ID:\#CATEGORY_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25494537048873578668
 ,p_created_on=>wwv_flow_imp.dz('20261218205513Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226140424Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164253Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -32697,9 +32769,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261218205513Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219195735Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164253Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33246,7 +33317,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261218205905Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226171750Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164323Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33313,7 +33384,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261218205908Z')
-,p_updated_on=>wwv_flow_imp.dz('20261218205956Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164323Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33331,9 +33402,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:9:&APP_SESSION.::&DEBUG.:RP:P9_LOCATION_ID:\#LOCATION_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25494878978903602207
 ,p_created_on=>wwv_flow_imp.dz('20261218205908Z')
-,p_updated_on=>wwv_flow_imp.dz('20261218205956Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164323Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33471,9 +33543,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261218205909Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225180216Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164323Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33512,7 +33583,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261218205902Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261218205905Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227182641Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33710,15 +33781,16 @@ wwv_flow_imp_page.create_page_item(
 ,p_display_as=>'NATIVE_NUMBER_FIELD'
 ,p_cSize=>32
 ,p_cMaxlength=>255
-,p_label_alignment=>'RIGHT'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'max_value', '90',
+  'min_value', '-90',
   'number_alignment', 'left',
   'virtual_keyboard', 'decimal')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261218205905Z')
-,p_updated_on=>wwv_flow_imp.dz('20261218205905Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227182641Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -33755,15 +33827,16 @@ wwv_flow_imp_page.create_page_item(
 ,p_display_as=>'NATIVE_NUMBER_FIELD'
 ,p_cSize=>32
 ,p_cMaxlength=>255
-,p_label_alignment=>'RIGHT'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'max_value', '180',
+  'min_value', '-180',
   'number_alignment', 'left',
   'virtual_keyboard', 'decimal')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261218205905Z')
-,p_updated_on=>wwv_flow_imp.dz('20261218205905Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227182641Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34140,7 +34213,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226171209Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164407Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34154,6 +34227,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'ISSUEREPORT'
+,p_query_where=>'(:APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'') OR Citizen_ID = CIVICLENS_MY_CITIZEN_ID)'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -34186,7 +34260,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219155523Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226141517Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164407Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34204,9 +34278,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:12:&APP_SESSION.::&DEBUG.:RP:P12_REPORT_ID:\#REPORT_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_internal_uid=>25663015222696419618
 ,p_created_on=>wwv_flow_imp.dz('20261219155523Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226111557Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164407Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34419,9 +34494,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>'!'||wwv_flow_imp.id(25729265309137359401)
 ,p_created_on=>wwv_flow_imp.dz('20261219155523Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226091833Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164407Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34460,7 +34534,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219155517Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226091436Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227182604Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34610,10 +34684,11 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_lov_display_extra=>'YES'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226091136Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101742Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34642,10 +34717,11 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_lov_display_extra=>'YES'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226090717Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101742Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34665,6 +34741,7 @@ wwv_flow_imp_page.create_page_item(
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'display_as', 'POPUP',
   'max_date', 'NONE',
@@ -34673,7 +34750,7 @@ wwv_flow_imp_page.create_page_item(
   'show_time', 'N',
   'use_defaults', 'Y')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225172648Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101741Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34691,17 +34768,17 @@ wwv_flow_imp_page.create_page_item(
 ,p_cSize=>60
 ,p_cMaxlength=>2000
 ,p_cHeight=>4
-,p_label_alignment=>'RIGHT'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'auto_height', 'N',
   'character_counter', 'N',
   'resizable', 'Y',
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219155519Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101741Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34725,10 +34802,11 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_lov_display_extra=>'YES'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226091205Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101742Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34750,10 +34828,11 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
 ,p_lov_display_extra=>'YES'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226091436Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101741Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34787,20 +34866,19 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_source_plug_id=>wwv_flow_imp.id(25663002250243419253)
 ,p_prompt=>'Status'
 ,p_source=>'STATUS'
-,p_display_as=>'NATIVE_TEXT_FIELD'
-,p_cSize=>32
-,p_cMaxlength=>20
+,p_display_as=>'NATIVE_SELECT_LIST'
+,p_lov=>'STATIC2:Open;Open,In Progress;In Progress,Resolved;Resolved,Closed;Closed'
+,p_lov_display_null=>'YES'
+,p_cHeight=>1
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
-,p_security_scheme=>wwv_flow_imp.id(25733584984800604294)
+,p_lov_display_extra=>'YES'
+,p_security_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
-  'disabled', 'N',
-  'submit_when_enter_pressed', 'N',
-  'subtype', 'TEXT',
-  'trim_spaces', 'BOTH')).to_clob
+  'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225171752Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227182604Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -34817,17 +34895,17 @@ wwv_flow_imp_page.create_page_item(
 ,p_display_as=>'NATIVE_TEXT_FIELD'
 ,p_cSize=>32
 ,p_cMaxlength=>150
-,p_label_alignment=>'RIGHT'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
+,p_security_scheme=>'!'||wwv_flow_imp.id(25733584984800604294)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'disabled', 'N',
   'submit_when_enter_pressed', 'N',
   'subtype', 'TEXT',
   'trim_spaces', 'BOTH')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219155519Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219155519Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227101741Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35224,7 +35302,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261226110319Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226172122Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164438Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35259,6 +35337,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'INFRASTRUCTURE'
+,p_query_where=>'(:APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'') OR Report_ID IN (SELECT Report_ID FROM ISSUEREPORT WHERE Citizen_ID = CIVICLENS_MY_CITIZEN_ID))'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -35291,7 +35370,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261226110322Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113819Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164438Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35309,9 +35388,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:15:&APP_SESSION.::&DEBUG.:RP:P15_REPORT_ID:\#REPORT_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>27240730070195520890
 ,p_created_on=>wwv_flow_imp.dz('20261226110322Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113819Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164438Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35402,9 +35482,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261226110322Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226172122Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164438Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35443,7 +35522,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261226110317Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226113850Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227182511Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35548,9 +35627,10 @@ wwv_flow_imp_page.create_page_button(
 ,p_confirm_style=>'danger'
 ,p_button_condition=>'P15_REPORT_ID'
 ,p_button_condition_type=>'ITEM_IS_NOT_NULL'
+,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20261226110319Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226110319Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227154336Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35641,19 +35721,18 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_source_plug_id=>wwv_flow_imp.id(27240716225210520553)
 ,p_prompt=>'Road Type'
 ,p_source=>'ROADTYPE'
-,p_display_as=>'NATIVE_TEXT_FIELD'
-,p_cSize=>32
-,p_cMaxlength=>30
+,p_display_as=>'NATIVE_SELECT_LIST'
+,p_lov=>'STATIC2:Highway;Highway,Street;Street,Bridge;Bridge,Foothpath;Footpath'
+,p_lov_display_null=>'YES'
+,p_cHeight=>1
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
+,p_lov_display_extra=>'YES'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
-  'disabled', 'N',
-  'submit_when_enter_pressed', 'N',
-  'subtype', 'TEXT',
-  'trim_spaces', 'BOTH')).to_clob
+  'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261226110319Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113850Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227182511Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35751,7 +35830,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219160710Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226172303Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164504Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35786,6 +35865,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'SAFETY'
+,p_query_where=>'(:APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'') OR Report_ID IN (SELECT Report_ID FROM ISSUEREPORT WHERE Citizen_ID = CIVICLENS_MY_CITIZEN_ID))'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -35818,7 +35898,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219160714Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113026Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164504Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35836,9 +35916,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:17:&APP_SESSION.::&DEBUG.:RP:P17_REPORT_ID:\#REPORT_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25667806992750490756
 ,p_created_on=>wwv_flow_imp.dz('20261219160714Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113026Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164504Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35931,9 +36012,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261219160714Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226172151Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164504Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -35972,7 +36052,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219160707Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226113915Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227154401Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36077,9 +36157,10 @@ wwv_flow_imp_page.create_page_button(
 ,p_confirm_style=>'danger'
 ,p_button_condition=>'P17_REPORT_ID'
 ,p_button_condition_type=>'ITEM_IS_NOT_NULL'
+,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20261219160710Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219160710Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227154401Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36279,7 +36360,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219160914Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226172347Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164528Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36314,6 +36395,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'ENVIRONMENT'
+,p_query_where=>'(:APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'') OR Report_ID IN (SELECT Report_ID FROM ISSUEREPORT WHERE Citizen_ID = CIVICLENS_MY_CITIZEN_ID))'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -36346,7 +36428,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219160917Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113336Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164528Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36364,9 +36446,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:19:&APP_SESSION.::&DEBUG.:RP:P19_REPORT_ID:\#REPORT_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25667518354976197460
 ,p_created_on=>wwv_flow_imp.dz('20261219160917Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113336Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164528Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36459,9 +36542,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261219160917Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226172224Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164528Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36500,7 +36582,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219160911Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226113619Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227182301Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36605,9 +36687,10 @@ wwv_flow_imp_page.create_page_button(
 ,p_confirm_style=>'danger'
 ,p_button_condition=>'P19_REPORT_ID'
 ,p_button_condition_type=>'ITEM_IS_NOT_NULL'
+,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_database_action=>'DELETE'
 ,p_created_on=>wwv_flow_imp.dz('20261219160914Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219160914Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227154431Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36667,7 +36750,7 @@ wwv_flow_imp_page.create_page_item(
 ,p_prompt=>'Pollution Type'
 ,p_source=>'POLLUTIONTYPE'
 ,p_display_as=>'NATIVE_SELECT_LIST'
-,p_lov=>'STATIC2:Air;Air,Noise;Noise,Waste;Waste,Water;Water'
+,p_lov=>'STATIC2:Air;Air,Noise;Noise,Waste;Waste,Water;Water,Soil;Soil'
 ,p_lov_display_null=>'YES'
 ,p_cHeight=>1
 ,p_field_template=>1612549789555753698
@@ -36677,7 +36760,7 @@ wwv_flow_imp_page.create_page_item(
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219160913Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226113530Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227182301Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36806,7 +36889,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219161453Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226145417Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164600Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36873,7 +36956,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219161456Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226114134Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164600Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -36891,9 +36974,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:21:&APP_SESSION.::&DEBUG.:RP:P21_UPDATE_ID:\#UPDATE_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25668977970292231351
 ,p_created_on=>wwv_flow_imp.dz('20261219161456Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226114134Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164600Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -37032,9 +37116,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261219161456Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225173658Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164600Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -37721,7 +37804,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219162006Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226163432Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164637Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -37788,7 +37871,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219162010Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226131308Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164637Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -37806,9 +37889,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:24:&APP_SESSION.::&DEBUG.:RP:P24_ENTITY_ID:\#ENTITY_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25669899608093262727
 ,p_created_on=>wwv_flow_imp.dz('20261219162010Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226131308Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164637Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -37930,9 +38014,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261219162010Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219201850Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164637Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38558,7 +38641,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219162614Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226170502Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164722Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38593,6 +38676,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'VOLUNTEER'
+,p_query_where=>'(:APP_USER_ROLE = ''ADMIN'' OR Citizen_ID = CIVICLENS_MY_CITIZEN_ID)'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -38625,7 +38709,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219162617Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226110724Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164722Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38643,9 +38727,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:27:&APP_SESSION.::&DEBUG.:RP:P27_CITIZEN_ID:\#CITIZEN_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_internal_uid=>25670228187267299502
 ,p_created_on=>wwv_flow_imp.dz('20261219162618Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226110724Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164722Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38740,9 +38825,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715713809057344151)
 ,p_created_on=>wwv_flow_imp.dz('20261219162618Z')
-,p_updated_on=>wwv_flow_imp.dz('20261225180019Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164722Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38781,7 +38865,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219162612Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226134536Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227181607Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38865,7 +38949,7 @@ wwv_flow_imp_page.create_page_button(
 ,p_button_condition_type=>'ITEM_IS_NULL'
 ,p_database_action=>'INSERT'
 ,p_created_on=>wwv_flow_imp.dz('20261219162614Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219162614Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227170034Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -38922,20 +39006,18 @@ wwv_flow_imp_page.create_page_item(
 ,p_item_source_plug_id=>wwv_flow_imp.id(25670217621506299144)
 ,p_prompt=>'Availability'
 ,p_source=>'AVAILABILITY'
-,p_display_as=>'NATIVE_TEXT_FIELD'
-,p_cSize=>32
-,p_cMaxlength=>20
-,p_label_alignment=>'RIGHT'
+,p_display_as=>'NATIVE_SELECT_LIST'
+,p_lov=>'STATIC2:Weekdays;Weekdays,Weekends;Weekends,Anytime;Anytime'
+,p_lov_display_null=>'YES'
+,p_cHeight=>1
 ,p_field_template=>1612549609962752680
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
+,p_lov_display_extra=>'YES'
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
-  'disabled', 'N',
-  'submit_when_enter_pressed', 'N',
-  'subtype', 'TEXT',
-  'trim_spaces', 'BOTH')).to_clob
+  'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219162614Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219162614Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227181607Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39048,7 +39130,45 @@ wwv_flow_imp_page.create_page_process(
 ,p_error_display_location=>'INLINE_IN_NOTIFICATION'
 ,p_internal_uid=>25670224748046299188
 ,p_created_on=>wwv_flow_imp.dz('20261219162614Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219162614Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227170034Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_process(
+ p_id=>wwv_flow_imp.id(27317927537447566407)
+,p_process_sequence=>20
+,p_process_point=>'ON_SUBMIT_BEFORE_COMPUTATION'
+,p_process_type=>'NATIVE_PLSQL'
+,p_process_name=>'Set role'
+,p_static_id=>'set-role'
+,p_process_sql_clob=>'civiclens_set_role;'
+,p_process_clob_language=>'PLSQL'
+,p_error_display_location=>'INLINE_IN_NOTIFICATION'
+,p_internal_uid=>27317927537447566407
+,p_created_on=>wwv_flow_imp.dz('20261227171159Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227171159Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_process(
+ p_id=>wwv_flow_imp.id(27317927691897566408)
+,p_process_sequence=>10
+,p_process_point=>'ON_SUBMIT_BEFORE_COMPUTATION'
+,p_process_type=>'NATIVE_PLSQL'
+,p_process_name=>'Upgrade to VOLUNTEER'
+,p_static_id=>'upgrade-to-volunteer'
+,p_process_sql_clob=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'UPDATE APPUSER',
+'SET    Role = ''VOLUNTEER''',
+'WHERE  Role = ''CITIZEN''',
+'  AND  UPPER(TRIM(Username)) = (SELECT UPPER(TRIM(Email))',
+'                                FROM   CITIZEN',
+'                                WHERE  Citizen_ID = :P27_CITIZEN_ID);'))
+,p_process_clob_language=>'PLSQL'
+,p_error_display_location=>'INLINE_IN_NOTIFICATION'
+,p_internal_uid=>27317927691897566408
+,p_created_on=>wwv_flow_imp.dz('20261227172714Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227175130Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39091,7 +39211,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219162852Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226164010Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164800Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39137,7 +39257,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219162855Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226132141Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164800Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39155,9 +39275,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:29:&APP_SESSION.::&DEBUG.:RP:P29_ASSIGNMENT_ID:\#ASSIGNMENT_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_internal_uid=>25672546873679620872
 ,p_created_on=>wwv_flow_imp.dz('20261219162855Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226132141Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164800Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39292,9 +39413,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_created_on=>wwv_flow_imp.dz('20261219162855Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219202047Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164800Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39881,7 +40001,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219163153Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226164415Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164827Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39948,7 +40068,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219163156Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226132913Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164827Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -39966,9 +40086,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:32:&APP_SESSION.::&DEBUG.:RP:P32_RESOLUTION_ID:\#RESOLUTION_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_internal_uid=>25672676396052638952
 ,p_created_on=>wwv_flow_imp.dz('20261219163156Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226132913Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164827Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40094,9 +40215,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_created_on=>wwv_flow_imp.dz('20261219163156Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219202240Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164827Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40135,7 +40255,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219163150Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226133316Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227180940Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40279,8 +40399,17 @@ wwv_flow_imp_page.create_page_item(
 ,p_prompt=>'Assignment ID'
 ,p_source=>'ASSIGNMENT_ID'
 ,p_display_as=>'NATIVE_SELECT_LIST'
-,p_named_lov=>'ASSIGNMENT.ASSIGNMENT_ID'
+,p_lov=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'SELECT TO_CHAR(a.Assignment_ID) AS D,',
+'       a.Assignment_ID AS R',
+'  FROM Assignment a',
+'  JOIN ISSUEREPORT r',
+'    ON a.Report_ID = r.Report_ID',
+' WHERE r.Status = ''Open''',
+' ORDER BY a.Assignment_ID'))
 ,p_lov_display_null=>'YES'
+,p_read_only_when=>'P32_RESOLUTION_ID'
+,p_read_only_when_type=>'ITEM_IS_NOT_NULL'
 ,p_field_template=>1612549789555753698
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
@@ -40288,7 +40417,7 @@ wwv_flow_imp_page.create_page_item(
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219163152Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226133316Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227180940Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40379,6 +40508,8 @@ wwv_flow_imp_page.create_page_item(
 ,p_lov=>'STATIC:admin;admin'
 ,p_lov_display_null=>'YES'
 ,p_cHeight=>1
+,p_display_when=>'P32_VERIFIEDBY'
+,p_display_when_type=>'ITEM_IS_NULL'
 ,p_field_template=>1612549609962752680
 ,p_item_template_options=>'#DEFAULT#'
 ,p_is_persistent=>'N'
@@ -40387,7 +40518,46 @@ wwv_flow_imp_page.create_page_item(
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
   'page_action_on_selection', 'NONE')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219163152Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226133316Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227160421Z')
+,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
+,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_validation(
+ p_id=>wwv_flow_imp.id(27317927396185566405)
+,p_validation_name=>'Resolved date valid'
+,p_static_id=>'resolved-date-valid'
+,p_validation_sequence=>10
+,p_validation=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'DECLARE',
+'    v_assigned DATE;',
+'    v_resolved DATE;',
+'BEGIN',
+'    IF :P32_RESOLVED_DATE IS NULL OR :P32_ASSIGNMENT_ID IS NULL THEN',
+'        RETURN NULL;',
+'    END IF;',
+'',
+'    v_resolved := TO_DATE(:P32_RESOLVED_DATE, ''DD-MON-YYYY'');',
+'',
+'    SELECT DateAssigned INTO v_assigned',
+'    FROM   ASSIGNMENT',
+'    WHERE  Assignment_ID = :P32_ASSIGNMENT_ID;',
+'',
+'    IF TRUNC(v_resolved) < TRUNC(v_assigned) THEN',
+'        RETURN ''The resolution date cannot be before the assignment date (''',
+'               || TO_CHAR(v_assigned, ''DD-MON-YYYY'') || '').'';',
+'    END IF;',
+'',
+'    IF TRUNC(v_resolved) > TRUNC(SYSDATE) THEN',
+'        RETURN ''The resolution date cannot be in the future.'';',
+'    END IF;',
+'',
+'    RETURN NULL;',
+'END;'))
+,p_validation2=>'PLSQL'
+,p_validation_type=>'FUNC_BODY_RETURNING_ERR_TEXT'
+,p_error_display_location=>'INLINE_WITH_FIELD_AND_NOTIFICATION'
+,p_created_on=>wwv_flow_imp.dz('20261227163232Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227163232Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40723,7 +40893,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'18'
 ,p_created_on=>wwv_flow_imp.dz('20261219163511Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226173431Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227164945Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40758,6 +40928,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_plug_item_display_point=>'ABOVE'
 ,p_query_type=>'TABLE'
 ,p_query_table=>'VOLUNTEERPARTICIPATION'
+,p_query_where=>'(:APP_USER_ROLE IN (''ADMIN'',''AUTHORITY'') OR Citizen_ID = CIVICLENS_MY_CITIZEN_ID)'
 ,p_include_rowid_column=>false
 ,p_plug_source_type=>'NATIVE_IR'
 ,p_prn_content_disposition=>'ATTACHMENT'
@@ -40790,7 +40961,7 @@ wwv_flow_imp_page.create_page_plug(
 ,p_prn_border_color=>'#666666'
 ,p_ai_enabled=>false
 ,p_created_on=>wwv_flow_imp.dz('20261219163514Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226173431Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164945Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40808,9 +40979,10 @@ wwv_flow_imp_page.create_worksheet(
 ,p_enable_mail_download=>'Y'
 ,p_detail_link=>'f?p=&APP_ID.:35:&APP_SESSION.::&DEBUG.:RP:P35_PARTICIPATION_ID:\#PARTICIPATION_ID#\'
 ,p_detail_link_text=>'<span role="img" aria-label="Edit" class="fa fa-edit" title="Edit"></span>'
+,p_detail_link_auth_scheme=>'!'||wwv_flow_imp.id(25733618018131607861)
 ,p_internal_uid=>25673274574344353183
 ,p_created_on=>wwv_flow_imp.dz('20261219163514Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226173431Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164945Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40924,9 +41096,8 @@ wwv_flow_imp_page.create_page_da_event(
 ,p_bind_type=>'bind'
 ,p_execution_type=>'IMMEDIATE'
 ,p_bind_event_type=>'apexafterclosedialog'
-,p_security_scheme=>'!'||wwv_flow_imp.id(25733618018131607861)
 ,p_created_on=>wwv_flow_imp.dz('20261219163514Z')
-,p_updated_on=>wwv_flow_imp.dz('20261219202536Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227164945Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -40965,7 +41136,7 @@ wwv_flow_imp_page.create_page(
 ,p_protection_level=>'C'
 ,p_page_component_map=>'02'
 ,p_created_on=>wwv_flow_imp.dz('20261219163507Z')
-,p_last_updated_on=>wwv_flow_imp.dz('20261226173457Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261227180312Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_last_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
@@ -41168,10 +41339,11 @@ wwv_flow_imp_page.create_page_item(
 ,p_is_persistent=>'N'
 ,p_security_scheme=>wwv_flow_imp.id(25715727622592349238)
 ,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'min_value', '0',
   'number_alignment', 'left',
   'virtual_keyboard', 'decimal')).to_clob
 ,p_created_on=>wwv_flow_imp.dz('20261219163510Z')
-,p_updated_on=>wwv_flow_imp.dz('20261226173457Z')
+,p_updated_on=>wwv_flow_imp.dz('20261227180312Z')
 ,p_created_by=>'IAMAHMADHASHMI@GMAIL.COM'
 ,p_updated_by=>'IAMAHMADHASHMI@GMAIL.COM'
 );
