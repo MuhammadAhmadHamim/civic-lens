@@ -279,10 +279,6 @@ civic-lens/
 
 ## ◈ How to Run It
 
-<details>
-<summary><b>Setup steps</b></summary>
-<br/>
-
 ```bash
 # Step 1 - Clone
 git clone https://github.com/MuhammadAhmadHamim/civic-lens.git
@@ -310,8 +306,6 @@ cd civic-lens
 
 **Sample data:** 16 citizens (7 of them volunteers), 9 categories, 12 authorities, 14 locations in 6 zones, 38 reports from June to December 2026, 35 assignments, 33 resolutions and 36 volunteer participation rows (148 volunteer hours).
 
-</details>
-
 ---
 
 ## ◈ Testing
@@ -332,18 +326,17 @@ Cross-check queries (`05_test_utilities.sql`) compare dashboard numbers against 
 
 ## ◈ Skills Being Forged
 
-<div align="center">
-
-![](https://img.shields.io/badge/Platform-Oracle_APEX-1B6B55?style=flat-square&logo=oracle&logoColor=white)
-![](https://img.shields.io/badge/Language-PL%2FSQL-18232E?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Database-Oracle_SQL-1B6B55?style=flat-square&logo=oracle&logoColor=white)
-![](https://img.shields.io/badge/Modelling-EERD-5B6B7A?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Tool-ERDPlus-18232E?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Security-RBAC_%26_Auth-1B6B55?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Design-Canva-5B6B7A?style=flat-square&logo=canva&logoColor=white)
-![](https://img.shields.io/badge/VCS-Git-18232E?style=flat-square&logo=git&logoColor=white)
-
-</div>
+<p align="center">
+  <img alt="Oracle APEX - App Development" src="https://img.shields.io/badge/Oracle%20APEX-App%20Development-1B6B55?style=flat-square&logo=oracle&logoColor=F6F1E7&labelColor=18232E" />
+  <img alt="Oracle SQL - Schema Design" src="https://img.shields.io/badge/Oracle%20SQL-Schema%20Design-1B6B55?style=flat-square&logo=oracle&logoColor=F6F1E7&labelColor=18232E" />
+  <img alt="Oracle SQL - Analytical Queries" src="https://img.shields.io/badge/Oracle%20SQL-Analytical%20Queries-E0A526?style=flat-square&logo=oracle&logoColor=F6F1E7&labelColor=18232E" />
+  <img alt="PL/SQL - Triggers and Auth" src="https://img.shields.io/badge/PL%2FSQL-Triggers%20%26%20Auth-E4572E?style=flat-square&logo=oracle&logoColor=F6F1E7&labelColor=18232E" />
+  <img alt="Security - RBAC and Custom Auth" src="https://img.shields.io/badge/Security-RBAC%20%26%20Custom%20Auth-E4572E?style=flat-square&labelColor=18232E" />
+  <img alt="EERD - Data Modelling" src="https://img.shields.io/badge/EERD-Data%20Modelling-5B6B7A?style=flat-square&labelColor=18232E" />
+  <img alt="ERDPlus - Diagramming" src="https://img.shields.io/badge/ERDPlus-Diagramming-5B6B7A?style=flat-square&labelColor=18232E" />
+  <img alt="Canva - Logo and Branding" src="https://img.shields.io/badge/Canva-Logo%20%26%20Branding-E0A526?style=flat-square&logo=canva&logoColor=F6F1E7&labelColor=18232E" />
+  <img alt="Git - Version Control" src="https://img.shields.io/badge/Git-Version%20Control-1B6B55?style=flat-square&logo=git&logoColor=F6F1E7&labelColor=18232E" />
+</p>
 
 ---
 
