@@ -190,7 +190,7 @@ END;
 ## ◈ The App
 
 <details>
-<summary><b>Dashboard (role-aware)</b></summary>
+<summary><b>🎛️ Dashboard (role-aware)</b></summary>
 <br/>
 
 - **Admin and Authority:** KPI cards (total, open and resolved reports, volunteer hours), reports by status, reports by category, and a filed-vs-resolved monthly trend.
@@ -199,7 +199,7 @@ END;
 </details>
 
 <details>
-<summary><b>Analytics page (Admin and Authority)</b></summary>
+<summary><b>📊 Analytics page (Admin and Authority)</b></summary>
 <br/>
 
 | # | Report | File |
@@ -236,11 +236,11 @@ Logo: a wrench with a clock at its corner, meaning time to resolution and the ac
 
 | Login page | Dashboard |
 |---|---|
-| ![Login](docs/screenshots/login-page.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+| ![Login](docs/screenshots/login-page.PNG) | ![Dashboard](docs/screenshots/dashboard.PNG) |
 
 | Report form | Analytics |
 |---|---|
-| ![Report form](docs/screenshots/report-form.png) | ![Analytics](docs/screenshots/analytics.png) |
+| ![Report form](docs/screenshots/report-form.PNG) | ![Analytics](docs/screenshots/analytics.PNG) |
 
 ---
 
@@ -283,15 +283,21 @@ civic-lens/
 <summary><b>Setup steps</b></summary>
 <br/>
 
-1. Create (or open) an Oracle APEX workspace.
-2. Go to **SQL Workshop > SQL Scripts** and run the scripts **in this order**:
+```bash
+# Step 1 - Clone
+git clone https://github.com/MuhammadAhmadHamim/civic-lens.git
+cd civic-lens
+```
+
+2. Create (or open) an Oracle APEX workspace.
+3. Go to **SQL Workshop > SQL Scripts** and run the scripts **in this order**:
    1. `01_create_table.sql`
    2. `02_insert_data.sql`
    3. `03_auth_setup.sql`
    4. `04_business_rules.sql` (must come after the sample data, which writes its own status history)
-3. Go to **App Builder > Import**, upload `apex/civic-lens_app.sql` and install the application.
-4. Run the app and log in with one of the demo accounts below.
-5. Optional: run `sql/analytics/*.sql` in SQL Workshop to see the raw query results.
+4. Go to **App Builder > Import**, upload `apex/civic-lens_app.sql` and install the application.
+5. Run the app and log in with one of the demo accounts below.
+6. Optional: run `sql/analytics/*.sql` in SQL Workshop to see the raw query results.
 
 **Demo accounts** (for demonstration only, change them before any real use)
 
